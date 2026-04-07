@@ -2,6 +2,7 @@ import TypingText from "@/components/TypingText";
 import RotatingBadge from "@/components/RotatingBadge";
 import StackedCards from "@/components/StackedCards";
 import VisualCreativity from "@/components/VisualCreativity";
+import OurClient from "@/components/OurClient";
 
 export default function Home() {
   return (
@@ -18,6 +19,9 @@ export default function Home() {
 
       {/* Visual Creativity Section */}
       <VisualCreativity />
+
+      {/* Our Client Section */}
+      <OurClient />
     </div>
   );
 }

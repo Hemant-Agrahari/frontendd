@@ -380,3 +380,19 @@ body {
     font-size: 1.75rem;
   }
 }
+
+/* OurClient Section Styles */
+.client-logo-img {
+  filter: grayscale(100%);
+  opacity: 0.6;
+  transition: all 0.3s ease-in-out;
+}
+
+.client-logo-wrapper:hover .client-logo-img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.marquee-wrapper {
+  overflow: hidden;
+}
