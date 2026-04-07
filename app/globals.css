@@ -13,9 +13,8 @@ body {
 }
 
 .container-custom {
-  width: 100%;
-  padding-left: 20px;
-  padding-right: 20px;
+  width: 1440px;
+  margin: 0 auto;
 }
 
 @keyframes spin-slow {
@@ -130,48 +129,254 @@ body {
 /* Stacked Cards */
 .stacked-wrapper {
   width: 100%;
-  max-width: 1200px;
-  margin: auto;
-  padding-top: 100px;
-  padding-bottom: 400px;
+  padding: 0 50px 0px;
+  /* Zero top padding to eliminate space */
 }
 
 .stacked-card {
   position: sticky;
-  height: 80vh;
-  margin-bottom: 120px;
-  border-radius: 24px;
+
+  /* Screen fit height */
+  height: 67vh;
+  margin-bottom: 40px;
+  /* Reduced margin */
+  border-radius: 40px;
   overflow: hidden;
-  background: #eaeaea;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
-  transform: translateY(120px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  transform: translateY(20px);
   will-change: transform;
-}
-
-.stacked-card-header {
-  height: 140px;
-  padding: 20px 30px;
-  background: linear-gradient(135deg, #1e3c72, #2a5298, #4ca1af);
-  color: white;
+  padding: 25px 50px;
+  color: #ffffff;
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
+  justify-content: center;
 }
 
-.stacked-card-number {
-  font-size: 18px;
-  opacity: 0.8;
+.stacked-card-inner {
+  height: 100%;
 }
 
-.stacked-card-header h2 {
-  font-size: 48px;
+/* Pill Label */
+.stacked-card-label {
+  margin-bottom: 10px;
+}
+
+.stacked-pill {
+  display: inline-block;
+  padding: 6px 20px;
+  border: 1.5px solid currentColor;
+  border-radius: 50px;
+  font-size: 13px;
   font-weight: 500;
-  margin: 0;
+  letter-spacing: 0.05em;
 }
 
-.stacked-card-body {
-  padding: 40px;
-  font-size: 18px;
-  color: #333;
-  max-width: 600px;
+/* Large Title */
+.stacked-card-title {
+  font-size: clamp(4rem, 15vw, 40px);
+  font-weight: 800;
+  line-height: 0.85;
+  letter-spacing: -0.04em;
+  color: inherit;
+  opacity: 0.9;
+}
+
+/* Content Split: Image + Text */
+.stacked-card-content {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  height: 37vh;
+}
+
+.stacked-card-image {
+  max-width: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  height: 37vh;
+}
+
+.stacked-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* Info/Text Side */
+.stacked-card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.stacked-card-heading {
+  font-size: clamp(2rem, 4vw, 54px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 15px 0;
+  color: inherit;
+}
+
+.stacked-card-desc {
+  font-size: 16px;
+  line-height: 1.5;
+  opacity: 0.8;
+  margin: 0 0 25px 0;
+}
+
+.stacked-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: inherit;
+  text-decoration: none;
+}
+
+.stacked-arrow {
+  font-size: 20px;
+}
+
+/* Visual Creativity Section */
+.creativity-section {
+  background-color: #000;
+  color: #fff;
+  padding: 100px 0;
+}
+
+.creativity-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 80px;
+}
+
+.creativity-grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.creativity-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.offset-col {
+  margin-top: 100px;
+}
+
+.creativity-card {
+  border-radius: 40px;
+  overflow: hidden;
+  background: #1a1a1a;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.creativity-card:hover {
+  transform: translateY(-15px) scale(1.02);
+  z-index: 10;
+}
+
+.creativity-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+
+
+.see-more-btn {
+  background-color: #E31E24;
+  color: #fff;
+  border: none;
+  padding: 16px 40px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  margin-top: 40px;
+  transition: all 0.3s ease;
+}
+
+.see-more-btn:hover {
+  background-color: #c4191f;
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(227, 30, 36, 0.4);
+}
+
+.btn-arrow {
+  font-size: 20px;
+}
+
+/* Responsiveness for Creativity Section */
+@media (max-width: 1199px) {
+  .creativity-grid {
+    padding: 0 20px;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 991px) {
+  .creativity-grid {
+    gap: 20px;
+  }
+
+  .creativity-card {
+    border-radius: 30px;
+  }
+
+  .offset-col {
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 767px) {
+  .creativity-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .creativity-col {
+    width: 100% !important;
+    max-width: 450px;
+    flex: none !important;
+  }
+
+  .offset-col {
+    margin-top: 0;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  /* .stacked-card-content {
+    flex-direction: column;
+  } */
+
+  .stacked-card-image {
+    flex: none;
+    max-width: 100%;
+  }
+
+  .stacked-card-title {
+    font-size: 2.5rem;
+  }
+
+  .stacked-card-heading {
+    font-size: 1.75rem;
+  }
 }

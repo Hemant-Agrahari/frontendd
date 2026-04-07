@@ -26,7 +26,7 @@ export default function RootLayout({
     >
       <body className="d-flex flex-column min-vh-100 bg-black text-white m-0 p-0">
         <Header />
-        <main className="flex-grow-1 container-custom">
+        <main className="flex-grow-1">
           {children}
         </main>
         <Footer />
