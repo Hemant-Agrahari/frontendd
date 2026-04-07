@@ -1,0 +1,96 @@
+"use client";
+
+import React, { useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
+
+const TABS = [
+    "Brand Building",
+    "Packaging",
+    "360 view",
+    "Brochuer/Menu",
+    "UI UX",
+    "Event",
+    "Outdoor/ Print",
+    "Social Media",
+];
+
+const WORK_ITEMS = [
+    { id: 1, title: "GULAB OIL", category: "Packaging", image: "/assets/product.png" },
+    { id: 2, title: "BRAND IDENTITY", category: "Brand Building", image: "/assets/image1.png" },
+    { id: 3, title: "GULAB OIL", category: "Packaging", image: "/assets/product.png" },
+    { id: 4, title: "GULAB OIL", category: "Packaging", image: "/assets/product.png" },
+    { id: 5, title: "GULAB OIL", category: "Packaging", image: "/assets/product.png" },
+    { id: 6, title: "GULAB OIL", category: "Packaging", image: "/assets/product.png" },
+];
+
+const InnovativeWork = () => {
+    const [activeTab, setActiveTab] = useState("Packaging");
+
+    return (
+        <section id="innovative-work" className="innovative-section bg-black text-white py-5">
+            <div className="container-custom">
+                {/* Header content */}
+                <div className="text-center mb-5">
+                    <h2 className="display-3 fw-bold mb-4">OUR<br />INNOVATIVE WORK</h2>
+                    <p className="description-text mx-auto" style={{ maxWidth: '700px', opacity: 0.7 }}>
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+                    </p>
+                </div>
+
+                {/* Tabs */}
+                <div className="d-flex flex-wrap justify-content-center gap-2 mb-5">
+                    {TABS.map((tab) => (
+                        <button
+                            key={tab}
+                            onClick={() => setActiveTab(tab)}
+                            className={`tab-pill ${activeTab === tab ? "active" : ""}`}
+                        >
+                            {tab}
+                        </button>
+                    ))}
+                </div>
+
+                {/* Grid */}
+                <div className="row g-4 mb-5">
+                    {WORK_ITEMS.map((item) => (
+                        <div key={item.id} className="col-md-4">
+                            <Link href="/shree-maruti" className="text-decoration-none">
+                                <div className="work-card">
+                                    <div className="work-card-img-wrapper">
+                                        <Image
+                                            src={item.image}
+                                            alt={item.title}
+                                            fill
+                                            className="work-card-img"
+                                        />
+                                        {/* Hover Overlay */}
+                                        <div className="work-card-overlay">
+                                            <div className="overlay-content text-center">
+                                                <h4 className="fw-bold mb-3">{item.title}</h4>
+                                                <div className="red-circle-btn mx-auto mb-2">
+                                                    <span className="arrow-icon">↗</span>
+                                                </div>
+                                                <p className="mb-0 small fw-bold">See Our Work</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </Link>
+                        </div>
+                    ))}
+                </div>
+
+                {/* Bottom Button */}
+                <div className="text-center">
+                    <button className="see-more-btn-red">
+                        See More <span className="arrow-circle">→</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+    );
+};
+
+export default InnovativeWork;

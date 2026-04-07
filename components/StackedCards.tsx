@@ -151,7 +151,7 @@ export default function StackedCards() {
                             <div className="stacked-card-info">
                                 <h3 className="stacked-card-heading">{card.heading}</h3>
                                 <p className="stacked-card-desc">{card.desc}</p>
-                                <a href="#" className="stacked-card-link">
+                                <a href="/innovative-work" className="stacked-card-link">
                                     SEE MORE <span className="stacked-arrow">⟶</span>
                                 </a>
                             </div>
