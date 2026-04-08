@@ -1,51 +1,29 @@
 "use client";
 
-import { useState, useEffect } from "react";
-
-const WORDS = ["I'm Innovate", "I'm Create", "I'm Design", "I'm Build"];
+import { TypeAnimation } from "react-type-animation";
 
 export default function TypingText() {
-    const [wordIndex, setWordIndex] = useState(0);
-    const [text, setText] = useState("");
-    const [isDeleting, setIsDeleting] = useState(false);
-
-    useEffect(() => {
-        const currentWord = WORDS[wordIndex];
-        let timeout: NodeJS.Timeout;
-
-        if (!isDeleting) {
-            // Typing
-            if (text.length < currentWord.length) {
-                timeout = setTimeout(() => {
-                    setText(currentWord.slice(0, text.length + 1));
-                }, 120);
-            } else {
-                // Pause before deleting
-                timeout = setTimeout(() => setIsDeleting(true), 1500);
-            }
-        } else {
-            // Deleting
-            if (text.length > 0) {
-                timeout = setTimeout(() => {
-                    setText(currentWord.slice(0, text.length - 1));
-                }, 60);
-            } else {
-                timeout = setTimeout(() => {
-                    setIsDeleting(false);
-                    setWordIndex((prev) => (prev + 1) % WORDS.length);
-                }, 500);
-            }
-        }
-
-
-        return () => clearTimeout(timeout);
-    }, [text, isDeleting, wordIndex]);
-
     return (
         <h1 className="typing-heading">
-            <span className="typing-dynamic">{text}</span>
-            <span className="typing-cursor">|</span>
+            <TypeAnimation
+                sequence={[
+                    "I'm Innovate",
+                    1500,
+                    "I'm Create",
+                    1500,
+                    "I'm Design",
+                    1500,
+                    "I'm Build",
+                    1500,
+                ]}
+                wrapper="span"
+                speed={50}
+                repeat={Infinity}
+                className="typing-dynamic"
+                style={{ display: 'inline-block', color: 'white' }}
+            />
+
+            {/* The cursor is handled by the library by default, but we can customize it in CSS if needed */}
         </h1>
     );
 }
-

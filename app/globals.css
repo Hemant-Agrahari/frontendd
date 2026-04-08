@@ -36,12 +36,13 @@ body {
 
 /* Typing Animation */
 .typing-heading {
-  font-size: 6rem;
+  font-size: clamp(2rem, 10vw, 6rem);
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.1;
   text-align: center;
 }
+
 
 .typing-static {
   color: #ffffff;
