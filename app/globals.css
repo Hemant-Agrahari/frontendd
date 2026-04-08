@@ -93,13 +93,13 @@ body {
 .rotating-char {
   position: absolute;
   left: 50%;
-  top: 0;
+  top: 8px;
   font-size: 0.65rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.15em;
   color: #ffffff;
-  transform-origin: 0 60px;
+  transform-origin: 0 52px;
 }
 
 .badge-center {
