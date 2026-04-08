@@ -7,12 +7,12 @@ import Link from "next/link";
 const TABS = [
     "Brand Building",
     "Packaging",
-    "360 view",
     "Brochuer/Menu",
     "UI UX",
     "Event",
     "Outdoor/ Print",
     "Social Media",
+    "360 view",
 ];
 
 const WORK_ITEMS = [
@@ -66,6 +66,7 @@ const InnovativeWork = () => {
                                             src={item.image}
                                             alt={item.title}
                                             fill
+                                            sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                                             className="work-card-img"
                                         />
                                         {/* Hover Overlay */}

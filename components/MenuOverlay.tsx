@@ -19,7 +19,9 @@ const MenuOverlay: React.FC<MenuOverlayProps> = ({ isOpen, onClose }) => {
                         src="/assets/ais-logo.png"
                         alt="AIS Logo"
                         fill
+                        sizes="80px"
                         className="object-fit-contain"
+                        priority
                     />
                 </Link>
                 <div className="position-relative d-flex align-items-center">

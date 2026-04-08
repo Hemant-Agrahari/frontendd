@@ -47,6 +47,7 @@ export default function Header() {
                             src="/assets/ais-logo.png"
                             alt="AIS Logo"
                             fill
+                            sizes="80px"
                             className="object-fit-contain"
                             priority
                         />
@@ -70,6 +71,7 @@ export default function Header() {
                             src="/assets/humbager.png"
                             alt="Menu Icon"
                             fill
+                            sizes="32px"
                             className="object-fit-contain"
                         />
                     </button>

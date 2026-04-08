@@ -41,8 +41,10 @@ const OurClient = () => {
                                 <Image
                                     src={client.logo}
                                     alt={client.name}
-                                    width={150}
-                                    height={40}
+                                    width={0}
+                                    height={0}
+                                    sizes="100vw"
+                                    unoptimized
                                     className="client-logo-img"
                                     style={{ width: 'auto', height: '40px' }}
                                 />

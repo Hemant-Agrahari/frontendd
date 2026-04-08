@@ -38,6 +38,20 @@ export default function VisualCreativity() {
                         <div className="creativity-card">
                             <Image src={images[4].src} alt={images[4].alt} width={images[4].width} height={images[4].height} className="creativity-img" />
                         </div>
+                        <div className="text-center mt-3">
+                            <button className="see-more-btn-red">
+                                See More
+                                <span className="arrow-circle ms-2" style={{ backgroundColor: 'transparent' }}>
+                                    <Image
+                                        src="/assets/arrow.png"
+                                        alt="arrow"
+                                        width={30}
+                                        height={30}
+                                        className="object-fit-contain"
+                                    />
+                                </span>
+                            </button>
+                        </div>
                     </div>
 
                     {/* Column 3 */}
@@ -51,20 +65,7 @@ export default function VisualCreativity() {
                     </div>
                 </div>
 
-                <div className="text-center mt-5">
-                    <button className="see-more-btn-red">
-                        See More
-                        <span className="arrow-circle ms-2" style={{ backgroundColor: 'transparent' }}>
-                            <Image
-                                src="/assets/arrow.png"
-                                alt="arrow"
-                                width={30}
-                                height={30}
-                                className="object-fit-contain"
-                            />
-                        </span>
-                    </button>
-                </div>
+
             </div>
         </section>
     );
