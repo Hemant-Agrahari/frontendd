@@ -39,20 +39,22 @@ export default function Header() {
                         onClick={() => setIsMenuOpen(true)}
                         style={{
                             width: "32px",
-                            height: "20px",
+                            height: "32px",
                             background: "transparent",
                             border: "none",
                             padding: 0,
                             cursor: "pointer",
-                            display: "flex",
-                            flexDirection: "column",
-                            justifyContent: "space-between",
+                            position: "relative",
                             zIndex: 1000
                         }}
                         aria-label="Open Menu"
                     >
-                        <div style={{ height: "2px", background: "white", width: "100%" }}></div>
-                        <div style={{ height: "2px", background: "white", width: "100%" }}></div>
+                        <Image
+                            src="/assets/humbager.png"
+                            alt="Menu Icon"
+                            fill
+                            className="object-fit-contain"
+                        />
                     </button>
                 </div>
             </header>

@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-const WORDS = ["Innovate", "Create", "Design", "Build"];
+const WORDS = ["I'm Innovate", "I'm Create", "I'm Design", "I'm Build"];
 
 export default function TypingText() {
     const [wordIndex, setWordIndex] = useState(0);
@@ -40,9 +40,9 @@ export default function TypingText() {
 
     return (
         <h1 className="typing-heading">
-            <span className="typing-static">I&apos;m </span>
             <span className="typing-dynamic">{text}</span>
             <span className="typing-cursor">|</span>
         </h1>
     );
 }
+
