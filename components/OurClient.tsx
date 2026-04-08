@@ -11,6 +11,16 @@ const CLIENTS = [
     { name: "TCS", logo: "/logos/tcs.png" },
     { name: "Unilever", logo: "/logos/unilever.png" },
     { name: "Shree Maruti", logo: "/logos/shree-maruti.png" },
+    { name: "DHL", logo: "/logos/DHL.png" },
+    { name: "Nestle", logo: "/logos/nestle.png" },
+    { name: "Emar", logo: "/logos/emar.png" },
+    { name: "Deloitte", logo: "/logos/deloitte.png" },
+    { name: "L&T", logo: "/logos/LT.png" },
+    { name: "Fujitsu", logo: "/logos/FUjitsu.png" },
+    { name: "mask-group", logo: "/logos/mask-group.png" },
+    { name: "parle-agro", logo: "/logos/parle-agro.png" },
+    { name: "shree-maruti", logo: "/logos/shree-maruti.png" },
+    { name: "hyatt", logo: "/logos/hyatt.png" },
 ];
 
 const OurClient = () => {

@@ -15,9 +15,10 @@ const cardsData = [
         image: "/assets/product.png",
         heading: "Strategic Brand Identity",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
+
     {
         id: "02",
         label: "Packaging",
@@ -25,8 +26,8 @@ const cardsData = [
         image: "/assets/product.png",
         heading: "Innovative Packaging Design",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
     {
         id: "03",
@@ -35,8 +36,8 @@ const cardsData = [
         image: "/assets/image1.png",
         heading: "Immersive 360° Experiences",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
     {
         id: "04",
@@ -45,8 +46,8 @@ const cardsData = [
         image: "/assets/product.png",
         heading: "Creative Print Solutions",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
     {
         id: "05",
@@ -55,8 +56,8 @@ const cardsData = [
         image: "/assets/image1.png",
         heading: "User-Centric Digital Design",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
     {
         id: "06",
@@ -65,8 +66,8 @@ const cardsData = [
         image: "/assets/product.png",
         heading: "Memorable Event Experiences",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
     {
         id: "07",
@@ -75,8 +76,8 @@ const cardsData = [
         image: "/assets/image1.png",
         heading: "Impactful Outdoor Advertising",
         desc: "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.",
-        bgColor: "#FFFFFF",
-        textColor: "#000000",
+        bgColor: "#E4E4E4",
+        textColor: "#1E1E1E",
     },
     {
         id: "08",

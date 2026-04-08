@@ -5,9 +5,9 @@ import Image from "next/image";
 
 const ContactPage = () => {
     return (
-        <div className="bg-black text-white min-vh-100 d-flex flex-column">
+        <div className="bg-black text-white min-vh-100 d-flex flex-column" style={{ paddingTop: '133px' }}>
             {/* Header Section */}
-            <section className="contact-header py-5 text-center">
+            <section className="contact-header pb-5 text-center">
                 <div className="container-custom">
                     <h1 className="contact-us-heading">CONTACT US</h1>
                 </div>
