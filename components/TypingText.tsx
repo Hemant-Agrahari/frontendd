@@ -22,8 +22,6 @@ export default function TypingText() {
                 className="typing-dynamic"
                 style={{ display: 'inline-block', color: 'white' }}
             />
-
-            {/* The cursor is handled by the library by default, but we can customize it in CSS if needed */}
         </h1>
     );
 }

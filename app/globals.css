@@ -185,11 +185,12 @@ body {
 /* Large Title */
 .stacked-card-title {
   font-size: clamp(4rem, 15vw, 40px);
-  font-weight: 800;
+  font-weight: 500;
   line-height: 0.85;
   letter-spacing: -0.04em;
   color: inherit;
   opacity: 0.9;
+  margin-bottom: 22px;
 }
 
 /* Content Split: Image + Text */
@@ -224,10 +225,11 @@ body {
 
 .stacked-card-heading {
   font-size: clamp(2rem, 4vw, 54px);
-  font-weight: 700;
+  font-weight: 500;
   line-height: 1.1;
   margin: 0 0 15px 0;
   color: inherit;
+
 }
 
 .stacked-card-desc {

@@ -35,8 +35,9 @@ const InnovativeWork = () => {
                     <h2 className="innovative-heading">OUR<br />INNOVATIVE WORK</h2>
                     <p className="description-text mx-auto" style={{ maxWidth: '700px' }}>
                         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
-                        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
+                        Lorem Ipsum has been the industry&apos;s standard dummy text ever since the 1500s
                     </p>
+
                 </div>
 
                 {/* Tabs */}
