@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 
 // const WORDS = ["HI IM INNOVATE"]; 
 const WORDS = ["HI I\u2019M INNOVATE"];
-const TYPING_SPEED = 100;
+const TYPING_SPEED = 80;
 const PAUSE_FULL = 2000;
 const PAUSE_EMPTY = 300;
 
