@@ -68,11 +68,15 @@ const InnovativeWork = () => {
                                         {/* Hover Overlay */}
                                         <div className="work-card-overlay">
                                             <div className="overlay-content text-center">
-                                                <h4 className="fw-bold mb-3">{item.title}</h4>
-                                                <div className="red-circle-btn mx-auto mb-2">
-                                                    <span className="arrow-icon">↗</span>
-                                                </div>
-                                                <p className="mb-0 small fw-bold">See Our Work</p>
+                                                <h4 className="work-overlay-title">{item.title}</h4>
+                                                <Image
+                                                    src="/assets/red-arrow.png"
+                                                    alt="View Work"
+                                                    width={56}
+                                                    height={56}
+                                                    className="mx-auto mb-2 d-block"
+                                                />
+                                                <p className="work-overlay-sub">See Our Work</p>
                                             </div>
                                         </div>
                                     </div>
@@ -85,7 +89,16 @@ const InnovativeWork = () => {
                 {/* Bottom Button */}
                 <div className="text-center">
                     <button className="see-more-btn-red">
-                        See More <span className="arrow-circle">→</span>
+                        See More
+                        <span className="arrow-circle ms-2" style={{ backgroundColor: 'transparent' }}>
+                            <Image
+                                src="/assets/arrow.png"
+                                alt="arrow"
+                                width={30}
+                                height={30}
+                                className="object-fit-contain"
+                            />
+                        </span>
                     </button>
                 </div>
             </div>

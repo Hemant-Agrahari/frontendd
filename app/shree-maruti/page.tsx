@@ -9,9 +9,9 @@ const ShreeMarutiPage = () => {
             <div className="container-custom">
                 {/* Header Section */}
                 <div className="text-center mb-5">
-                    <h1 className="display-2 fw-bold mb-3 tracking-tighter">SHREE MARUTI</h1>
-                    <h3 className="fw-medium mb-4" style={{ fontSize: '1.5rem', opacity: 0.9 }}>Branding</h3>
-                    <p className="description-text mx-auto" style={{ maxWidth: '800px', opacity: 0.7 }}>
+                    <h1 className="project-title mb-3">SHREE MARUTI</h1>
+                    <h3 className="project-subtitle">Branding</h3>
+                    <p className="project-desc">
                         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
                         Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
                     </p>
