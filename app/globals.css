@@ -168,10 +168,13 @@ body {
 }
 
 .stacked-pill {
-  display: inline-block;
-  padding: 6px 20px;
-  border: 1.5px solid currentColor;
-  border-radius: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 216px;
+  height: 47px;
+  border: 3px solid currentColor;
+  border-radius: 132px;
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.05em;
@@ -675,23 +678,41 @@ html {
   height: 100%;
   background-color: #000;
   z-index: 100001;
-  /* Higher than header 9999 */
   color: #fff;
   display: flex;
   flex-direction: column;
-  animation: fadeIn 0.4s ease-out forwards;
+  transition: opacity 0.4s ease, visibility 0.4s ease, transform 0.4s ease;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-30px);
 }
 
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(-20px);
-  }
+.menu-overlay.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
 
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.menu-logo-wrapper {
+  width: 80px;
+  height: 40px;
+}
+
+.menu-close-wrapper {
+  width: 32px;
+  height: 32px;
+  position: relative;
+}
+
+.menu-desc-text {
+  max-width: 488px;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1;
+  color: #c4c4c4;
+  margin-top: 20px;
 }
 
 .menu-header {
@@ -699,13 +720,12 @@ html {
 }
 
 .nav-item {
-  display: block;
+  display: flex;
   text-decoration: none;
   color: #fff;
-  margin-bottom: 2rem;
-  display: flex;
-  align-items: baseline;
-  justify-content: flex-end;
+  margin-bottom: 1.5rem;
+  align-items: flex-start;
+  justify-content: flex-start;
   gap: 1.5rem;
   transition: all 0.3s ease;
 }
@@ -713,14 +733,16 @@ html {
 .nav-number {
   font-size: 1.2rem;
   font-weight: 600;
-  opacity: 0.5;
+  color: #fff;
+  opacity: 1;
+  margin-top: 18px;
 }
 
 .nav-text {
-  font-size: 5rem;
-  font-weight: 800;
+  font-size: 79px;
+  font-weight: 400;
   line-height: 1;
-  text-transform: uppercase;
+  letter-spacing: 0.03em;
   color: transparent;
   -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.3);
   transition: all 0.3s ease;
@@ -729,7 +751,7 @@ html {
 .nav-item:hover .nav-text {
   color: #fff;
   -webkit-text-stroke: 1.5px #fff;
-  transform: translateX(-20px);
+  transform: translateX(10px);
 }
 
 .nav-item:hover .nav-number {
@@ -762,6 +784,11 @@ html {
   right: -5%;
 }
 
+.star-diagonal-right {
+  top: 100px;
+  right: 90px;
+}
+
 .star-bottom-left {
   bottom: -15%;
   left: 10%;
@@ -770,6 +797,12 @@ html {
 .menu-title {
   position: relative;
   z-index: 2;
+  font-size: 129px;
+  font-weight: 800;
+  line-height: 126px;
+  letter-spacing: 0.03em;
+  color: #fff;
+  margin: 0;
 }
 
 .hover-white:hover {
@@ -788,5 +821,101 @@ html {
 
   .nav-item {
     justify-content: flex-start;
+  }
+}
+
+/* Footer Typography */
+.footer-logo-text {
+  font-family: inherit;
+  font-size: clamp(32px, 8vw, 68px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+}
+
+.footer-nav-link {
+  font-size: 16px;
+  color: #5c5c5c;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.footer-nav-link:hover {
+  color: #fff;
+}
+
+.footer-nav-active {
+  color: #fff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+.footer-copyright {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 69px;
+  letter-spacing: 0.03em;
+  color: #5c5c5c;
+  margin: 0;
+}
+
+/* Contact Us Typography */
+.contact-us-heading {
+  font-family: inherit;
+  font-size: clamp(40px, 8vw, 82px);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #fff;
+  margin: 0;
+}
+
+.contact-subheading {
+  font-size: clamp(22px, 4vw, 28px);
+  font-weight: 600;
+  line-height: 1;
+  color: #fff;
+  margin: 0;
+}
+
+.contact-input::placeholder,
+.contact-textarea::placeholder {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.contact-input,
+.contact-textarea {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.contact-info-label {
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 25px;
+  letter-spacing: 0.02em;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+}
+
+@media (max-width: 767px) {
+  .contact-info-col {
+    border-right: none !important;
+    border-bottom: 1px solid rgba(108, 117, 125, 0.25);
+    padding-bottom: 2rem;
+  }
+
+  .contact-info-col:last-child {
+    border-bottom: none !important;
+    padding-bottom: 0;
   }
 }

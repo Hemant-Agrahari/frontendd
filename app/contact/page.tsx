@@ -9,7 +9,7 @@ const ContactPage = () => {
             {/* Header Section */}
             <section className="contact-header py-5 text-center">
                 <div className="container-custom">
-                    <h1 className="display-1 fw-bold tracking-tighter">CONTACT US</h1>
+                    <h1 className="contact-us-heading">CONTACT US</h1>
                 </div>
             </section>
 
@@ -34,7 +34,7 @@ const ContactPage = () => {
                         {/* Right Column: Form */}
                         <div className="col-lg-6 px-lg-5">
                             <div className="contact-form-container">
-                                <h2 className="mb-5 fw-bold">Send Us a Message</h2>
+                                <h2 className="contact-subheading mb-5">Send Us a Message</h2>
                                 <form className="contact-form">
                                     <div className="row g-4 mb-4">
                                         <div className="col-md-6">
@@ -81,18 +81,18 @@ const ContactPage = () => {
             <section className="contact-info-bar py-5 border-top border-secondary">
                 <div className="container-custom">
                     <div className="row text-center text-md-start">
-                        <div className="col-md-4 mb-4 mb-md-0 d-flex flex-column border-end border-secondary border-opacity-25 px-5">
-                            <span className="info-label text-secondary small mb-2">Email</span>
+                        <div className="col-md-4 mb-4 mb-md-0 d-flex flex-column border-end border-secondary border-opacity-25 px-5 contact-info-col">
+                            <span className="contact-info-label mb-2">Email</span>
                             <span className="info-value fw-bold">+91 98989 98989</span>
                         </div>
-                        <div className="col-md-4 mb-4 mb-md-0 d-flex flex-column border-end border-secondary border-opacity-25 px-5">
-                            <span className="info-label text-secondary small mb-2">Address</span>
+                        <div className="col-md-4 mb-4 mb-md-0 d-flex flex-column border-end border-secondary border-opacity-25 px-5 contact-info-col">
+                            <span className="contact-info-label mb-2">Address</span>
                             <span className="info-value fw-semibold" style={{ fontSize: '0.9rem' }}>
                                 B-707, Mondeal Square, PrahladNagar - SG Highway, Ahmedabad, Gujarat 380015
                             </span>
                         </div>
-                        <div className="col-md-4 d-flex flex-column px-5">
-                            <span className="info-label text-secondary small mb-2">Phone No.</span>
+                        <div className="col-md-4 d-flex flex-column px-5 contact-info-col">
+                            <span className="contact-info-label mb-2">Phone No.</span>
                             <span className="info-value fw-bold">+91 98989 98989</span>
                         </div>
                     </div>

@@ -14,7 +14,7 @@ export default function Footer() {
             <div className="container-custom d-flex flex-column align-items-center">
                 {/* Large Branding */}
                 <div className="mb-5 text-center">
-                    <h2 className="display-4 fw-bold" style={{ letterSpacing: "-0.05em" }}>
+                    <h2 className="footer-logo-text">
                         AIS INNOVATE
                     </h2>
                 </div>
@@ -26,7 +26,7 @@ export default function Footer() {
                             <li key={link.name}>
                                 <Link
                                     href={link.href}
-                                    className="text-secondary text-decoration-none transition-colors"
+                                    className={`footer-nav-link ${link.name === "Home" ? "footer-nav-active" : ""}`}
                                 >
                                     {link.name}
                                 </Link>
@@ -37,8 +37,8 @@ export default function Footer() {
 
                 {/* Copyright */}
                 <div className="w-100 pt-4 border-top border-secondary text-center">
-                    <p className="small text-secondary m-0">
-                        Copyright © 2024 AIS Innovate. All rights reserved.
+                    <p className="footer-copyright">
+                        Copyright © {new Date().getFullYear()} Ais Innovate. All rights reserved.
                     </p>
                 </div>
             </div>

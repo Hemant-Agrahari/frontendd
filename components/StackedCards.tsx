@@ -122,7 +122,7 @@ export default function StackedCards() {
                     key={index}
                     style={{
                         position: "sticky",
-                        top: `${index * 50}px`,
+                        top: `${index * 78}px`,
                         backgroundColor: card.bgColor,
                         color: card.textColor,
                         zIndex: index + 1,
