@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const NAV_LINKS = [
     { name: "Home", href: "/" },
@@ -9,6 +12,8 @@ const NAV_LINKS = [
 ];
 
 export default function Footer() {
+    const pathname = usePathname();
+
     return (
         <footer className="w-100 text-white pt-5 pb-4" style={{ backgroundColor: "#000" }}>
             <div className="container-custom d-flex flex-column align-items-center">
@@ -22,16 +27,19 @@ export default function Footer() {
                 {/* Navigation Links */}
                 <nav className="mb-5">
                     <ul className="list-unstyled d-flex flex-wrap justify-content-center gap-4 m-0">
-                        {NAV_LINKS.map((link) => (
-                            <li key={link.name}>
-                                <Link
-                                    href={link.href}
-                                    className={`footer-nav-link ${link.name === "Home" ? "footer-nav-active" : ""}`}
-                                >
-                                    {link.name}
-                                </Link>
-                            </li>
-                        ))}
+                        {NAV_LINKS.map((link) => {
+                            const isActive = pathname === link.href;
+                            return (
+                                <li key={link.name}>
+                                    <Link
+                                        href={link.href}
+                                        className={`footer-nav-link ${isActive ? "footer-nav-active" : ""}`}
+                                    >
+                                        {link.name}
+                                    </Link>
+                                </li>
+                            );
+                        })}
                     </ul>
                 </nav>
 

@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const ShreeMarutiPage = () => {
     return (
-        <div className="bg-black min-vh-100 text-white py-5">
+        <div className="bg-black min-vh-100 text-white" style={{ paddingTop: '100px', paddingBottom: '3rem' }}>
             <div className="container-custom">
                 {/* Header Section */}
                 <div className="text-center mb-5">

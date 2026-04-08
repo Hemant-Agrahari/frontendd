@@ -411,30 +411,45 @@ body {
   padding: 100px 0;
 }
 
+.innovative-heading {
+  font-family: inherit;
+  font-size: clamp(32px, 6vw, 100px);
+  font-weight: 500;
+  line-height: 1;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.tabs-container {
+  display: inline-flex;
+}
+
 .tab-pill {
-  background-color: #333;
+  background: #5E5E5E;
   color: #fff;
   border: none;
-  padding: 8px 18px;
+  padding: 10px 24px;
   border-radius: 50px;
-  font-size: 13px;
+  font-size: 17px;
   font-weight: 500;
+  line-height: 1;
   transition: all 0.3s ease;
   white-space: nowrap;
 }
 
-.tab-pill:hover {
-  background-color: #444;
-}
-
+.tab-pill:hover,
 .tab-pill.active {
-  background-color: #E31E24;
+  background: linear-gradient(180deg, #E31E24 0%, #FA2027 100%);
+  color: #fff;
 }
 
 .description-text {
-  font-size: 16px;
-  line-height: 1.6;
+  font-size: 17px;
+  font-weight: 300;
+  line-height: 1;
   margin-bottom: 40px;
+  opacity: 0.7;
 }
 
 .work-card {

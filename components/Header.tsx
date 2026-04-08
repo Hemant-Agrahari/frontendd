@@ -1,12 +1,14 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import MenuOverlay from "./MenuOverlay";
 
 export default function Header() {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const pathname = usePathname();
 
     // Disable body scroll when menu is open
     useEffect(() => {
@@ -19,7 +21,7 @@ export default function Header() {
 
     return (
         <>
-            <header className="fixed-top bg-transparent py-4" style={{ zIndex: 2000 }}>
+            <header className={`fixed-top bg-transparent py-4 ${(pathname === '/innovative-work' || pathname === '/shree-maruti') ? 'border-bottom border-secondary border-opacity-25' : ''}`} style={{ zIndex: 2000 }}>
                 <div className="container-custom d-flex align-items-center justify-content-between">
                     <Link
                         href="/"

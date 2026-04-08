@@ -32,24 +32,26 @@ const InnovativeWork = () => {
             <div className="container-custom">
                 {/* Header content */}
                 <div className="text-center mb-5">
-                    <h2 className="display-3 fw-bold mb-4">OUR<br />INNOVATIVE WORK</h2>
-                    <p className="description-text mx-auto" style={{ maxWidth: '700px', opacity: 0.7 }}>
+                    <h2 className="innovative-heading">OUR<br />INNOVATIVE WORK</h2>
+                    <p className="description-text mx-auto" style={{ maxWidth: '700px' }}>
                         Lorem Ipsum is simply dummy text of the printing and typesetting industry.
                         Lorem Ipsum has been the industry's standard dummy text ever since the 1500s
                     </p>
                 </div>
 
                 {/* Tabs */}
-                <div className="d-flex flex-wrap justify-content-center gap-2 mb-5">
-                    {TABS.map((tab) => (
-                        <button
-                            key={tab}
-                            onClick={() => setActiveTab(tab)}
-                            className={`tab-pill ${activeTab === tab ? "active" : ""}`}
-                        >
-                            {tab}
-                        </button>
-                    ))}
+                <div className="d-flex justify-content-center mb-5">
+                    <div className="tabs-container d-flex flex-wrap justify-content-center gap-2">
+                        {TABS.map((tab) => (
+                            <button
+                                key={tab}
+                                onClick={() => setActiveTab(tab)}
+                                className={`tab-pill ${activeTab === tab ? "active" : ""}`}
+                            >
+                                {tab}
+                            </button>
+                        ))}
+                    </div>
                 </div>
 
                 {/* Grid */}
