@@ -30,10 +30,13 @@ export default function TypingText() {
                     setText(currentWord.slice(0, text.length - 1));
                 }, 60);
             } else {
-                setIsDeleting(false);
-                setWordIndex((prev) => (prev + 1) % WORDS.length);
+                timeout = setTimeout(() => {
+                    setIsDeleting(false);
+                    setWordIndex((prev) => (prev + 1) % WORDS.length);
+                }, 500);
             }
         }
+
 
         return () => clearTimeout(timeout);
     }, [text, isDeleting, wordIndex]);

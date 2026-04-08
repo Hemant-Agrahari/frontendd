@@ -67,7 +67,16 @@ const ContactPage = () => {
                                     </div>
                                     <div className="text-end text-lg-start">
                                         <button type="button" className="send-msg-btn">
-                                            Send Message <span className="arrow-btn">→</span>
+                                            Send Message
+                                            <span className="arrow-circle ms-2" style={{ backgroundColor: 'transparent' }}>
+                                                <Image
+                                                    src="/assets/single-arrow.png"
+                                                    alt="arrow"
+                                                    width={30}
+                                                    height={30}
+                                                    className="object-fit-contain"
+                                                />
+                                            </span>
                                         </button>
                                     </div>
                                 </form>
