@@ -21,6 +21,13 @@ body {
   padding-right: 50px;
 }
 
+@media (max-width: 767px) {
+  .container-custom {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
 @keyframes spin-slow {
   from {
     transform: rotate(0deg);
@@ -377,13 +384,28 @@ body {
 
 /* Responsive */
 @media (max-width: 768px) {
-  /* .stacked-card-content {
+  .stacked-card {
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .stacked-card-content {
     flex-direction: column;
-  } */
+    height: auto;
+    gap: 30px;
+    align-items: flex-start;
+  }
 
   .stacked-card-image {
     flex: none;
     max-width: 100%;
+    height: auto;
+    width: 100%;
+  }
+
+  .stacked-img {
+    height: auto;
+    max-height: 350px;
   }
 
   .stacked-card-title {
@@ -728,12 +750,11 @@ html {
 
 .menu-desc-text {
   max-width: 488px;
-  font-size: 20px;
+  font-size: clamp(12px, 3vw, 20px);
   font-weight: 400;
-  line-height: 1;
+  line-height: 1.2;
   color: #c4c4c4;
   margin-top: 20px;
-
 }
 
 .menu-header {
@@ -806,21 +827,47 @@ html {
 }
 
 .star-diagonal-right {
-  top: 100px;
-  right: 90px;
+  top: 40px;
+  right: 60px;
+}
+
+@media (max-width: 991px) {
+  .star-diagonal-right {
+    top: 20px;
+    right: 50px;
+  }
 }
 
 .star-bottom-left {
-  bottom: -15%;
-  left: 10%;
+  bottom: 0;
+  left: 0;
+}
+
+@media (max-width: 991px) {
+  .star-bottom-left {
+    display: none;
+  }
+}
+
+.star-mobile-nav {
+  position: relative !important;
+  margin-top: 40px;
+  margin-left: 0;
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .star-mobile-nav {
+    display: none;
+  }
 }
 
 .menu-title {
   position: relative;
   z-index: 2;
-  font-size: 129px;
+  font-size: clamp(40px, 12vw, 129px);
   font-weight: 800;
-  line-height: 126px;
+  line-height: clamp(42px, 12vw, 126px);
   letter-spacing: 0.03em;
   color: #fff;
   margin: 0;
@@ -832,7 +879,13 @@ html {
 
 @media (max-width: 991px) {
   .nav-text {
-    font-size: 3.5rem;
+    font-size: clamp(32px, 10vw, 3.5rem);
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  }
+
+  .nav-number {
+    font-size: 1rem;
+    margin-top: 5px;
   }
 
   .menu-nav {
@@ -842,6 +895,8 @@ html {
 
   .nav-item {
     justify-content: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
   }
 }
 

@@ -75,20 +75,28 @@ const MenuOverlay: React.FC<MenuOverlayProps> = ({ isOpen, onClose }) => {
                             </Link>
                             <Link href="/innovative-work" onClick={onClose} className="nav-item">
                                 <span className="nav-number">03</span>
+                                <span className="nav-text">Work</span>
+                            </Link>
+                            <Link href="/about" onClick={onClose} className="nav-item">
+                                <span className="nav-number">04</span>
                                 <span className="nav-text">About Us</span>
                             </Link>
                             <Link href="/contact" onClick={onClose} className="nav-item">
-                                <span className="nav-number">04</span>
+                                <span className="nav-number">05</span>
                                 <span className="nav-text">Contact Us</span>
                             </Link>
                         </nav>
+                        {/* Star specifically for mobile, positioned below Contact Us */}
+                        <div className="star-icon star-mobile-nav d-lg-none">
+                            <Image src="/assets/star.png" alt="Star" width={30} height={30} />
+                        </div>
                     </div>
                 </div>
             </div>
 
             {/* Footer Socials */}
             <div className="menu-footer container-custom pb-4 text-secondary">
-                <div className="d-flex gap-4 small fw-medium">
+                <div className="d-flex flex-wrap gap-3 gap-md-4 small fw-medium">
                     <a href="#" className="text-reset text-decoration-none hover-white">LinkedIn</a>
                     <a href="#" className="text-reset text-decoration-none hover-white">Instagram</a>
                     <a href="#" className="text-reset text-decoration-none hover-white">Facebook</a>
